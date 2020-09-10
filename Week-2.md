@@ -17,13 +17,15 @@ Ik ga een wordsjabloon maken voor het project zodat ik daar de nieuwe info steed
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Ik verwacht niet een probleem hierbij te hebben. 
 
-# Naam
+# Matthijs Harren
 **Wat heb je sinds de vorige stand-up gedaan? **
+Interview gehouden met Dhr hannibal.
 
 **Wat ga je vandaag doen? **
+Verfijnen van sjabloon en helpen met het maken van groepssjabloon.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+De samenvoeging van de sjablonen moet even overlegt worden maar ik verwacht daarbij geen problemen.
 
 # Donderdag
 # Christiaan van Haasteren
@@ -44,9 +46,12 @@ ik ga de behoefte analyse afronden en beginnen aan de plan van aanpak
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 verwacht het niet
 
-# Naam
+# Matthijs Harren
 **Wat heb je sinds de vorige stand-up gedaan? **
+Behoefte analyse gemaakt.
 
 **Wat ga je vandaag doen? **
+Plan van aanpak maken.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Ik verwacht hierbij geen problemen
