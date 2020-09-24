@@ -1,12 +1,12 @@
 # Dinsdag
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
-
-**Wat ga je vandaag doen? **
-
+# Christiaan van Haasteren
+**Wat heb je sinds de vorige stand-up gedaan?**
+Plan van Aanpak gemaakt
+**Wat ga je vandaag doen?**
+Beginnen aan het FO
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Nee
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
 
@@ -23,12 +23,13 @@
 
 # Donderdag
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
-
-**Wat ga je vandaag doen? **
-
+# Christiaan van Haasteren
+**Wat heb je sinds de vorige stand-up gedaan?**
+Begonnen aan het FO
+**Wat ga je vandaag doen?**
+Verder werken aan het FO
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Nee
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
