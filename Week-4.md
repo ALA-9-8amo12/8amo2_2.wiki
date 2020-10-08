@@ -39,10 +39,10 @@ Nee
 niks
 
 **Wat ga je vandaag doen?**
-heb die dag niet echt iets gedaan aan project
+Ik ga vandaag de plan van aanpak afmaken
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-niks
+nee
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
 
