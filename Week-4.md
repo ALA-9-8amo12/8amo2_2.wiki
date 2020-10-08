@@ -7,13 +7,16 @@ Plan van Aanpak gemaakt
 Beginnen aan het FO
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Nee
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
 
-**Wat ga je vandaag doen? **
+# Sander Bish
+**Wat heb je sinds de vorige stand-up gedaan?**
+niks
+
+**Wat ga je vandaag doen?**
+heb die dag niet echt iets gedaan aan project
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+niks
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
 
@@ -31,13 +34,15 @@ Verder werken aan het FO
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Nee
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+# Sander Bish
+**Wat heb je sinds de vorige stand-up gedaan?**
+niks
 
-**Wat ga je vandaag doen? **
+**Wat ga je vandaag doen?**
+heb die dag niet echt iets gedaan aan project
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+niks
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
 
