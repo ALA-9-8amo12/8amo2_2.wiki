@@ -10,23 +10,27 @@ Vandaag wil ik gaan werken aan het menu
 Misschien een vage android bug, ben nog niet helemaal zeker met android.
 
 
-## Naam
+## Christiaan van Haasteren
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Het project aangemaakt in android studio en naar github gepushed
 
 **Wat ga je vandaag doen?**
-
+Begin maken aan de splashscreen
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Android bugs, verder niet.
 
 
 # Donderdag
-## Naam
+## Christiaan van Haasteren
 **Wat heb je sinds de vorige stand-up gedaan?**
+Begin gemaakt aan het project en besproken wie wat doet
 
 **Wat ga je vandaag doen?**
+Verder werken met de splashscreen en daarna Sander helpen met het dummy menu
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Android bugs, verder niet.
 
 
 ## Naam
