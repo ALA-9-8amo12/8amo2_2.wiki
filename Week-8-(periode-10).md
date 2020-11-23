@@ -33,9 +33,12 @@ Verder werken met de splashscreen en daarna Sander helpen met het dummy menu
 Android bugs, verder niet.
 
 
-## Naam
+## Sander
 **Wat heb je sinds de vorige stand-up gedaan?**
+Ik was begonnen aan het maken van het menu
 
 **Wat ga je vandaag doen?**
+Ik ga vandaag het menu afronden
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Denk het niet
