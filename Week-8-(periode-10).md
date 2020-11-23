@@ -38,7 +38,7 @@ Android bugs, verder niet.
 Ik was begonnen aan het maken van het menu
 
 **Wat ga je vandaag doen?**
-Ik ga vandaag het menu afronden
+Ik ga vandaag het menu afronden en dan vervolgens samen met Christiaan een code review doen en dan mergen
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Denk het niet
