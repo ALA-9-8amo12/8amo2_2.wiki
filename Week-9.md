@@ -30,13 +30,15 @@ Vandaag ga ik niet werken aan project ivm examens
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 niet van toepassing
 
-## Naam
+## Christiaan
 **Wat heb je sinds de vorige stand-up gedaan?**
+Ik heb de firebase database aangemaakt
 
 **Wat ga je vandaag doen?**
+In verband met examens ga ik vandaag niet met project bezig zijn
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Geen
 
 # Donderdag
 ## Sander
@@ -49,18 +51,12 @@ De firebase realtime database vullen
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Ik denk geen problemen te krijgen
 
-## Naam
+## Christiaan
 **Wat heb je sinds de vorige stand-up gedaan?**
+Niks in verband met examens
 
 **Wat ga je vandaag doen?**
+De app gereedmaken voor het ophalen van data vanuit de firebase database
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
-## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
-
-**Wat ga je vandaag doen?**
-
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
-
+Problemen met de connectie maken en of het ophalen van data
