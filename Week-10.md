@@ -41,12 +41,15 @@ Database vullen met data
 Nee
 
 # Donderdag
-## Naam
+## Christiaan
 **Wat heb je sinds de vorige stand-up gedaan?**
+De woorden tabel aangevuld met de missende woorden
 
 **Wat ga je vandaag doen?**
+De geluiden tabel zover mogelijk vullen
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Nee, kost gewoon veel tijd
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
