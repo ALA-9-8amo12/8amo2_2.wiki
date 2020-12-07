@@ -1,5 +1,5 @@
 # Maandag
-## Christiaan van Haasteren
+## Christiaan
 **Wat heb je sinds de vorige stand-up gedaan?**
 De app gereedmaken voor het ophalen van data vanuit de firebase database
 
@@ -51,7 +51,7 @@ De geluiden tabel zover mogelijk vullen
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Nee, kost gewoon veel tijd
 
-## Naam
+## Sander
 **Wat heb je sinds de vorige stand-up gedaan?**
 Was begonnen aan de oefen functionaliteit
 
