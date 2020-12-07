@@ -53,7 +53,10 @@ Nee, kost gewoon veel tijd
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
+Was begonnen aan de oefen functionaliteit
 
 **Wat ga je vandaag doen?**
+oefen functionaliteit
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+android
