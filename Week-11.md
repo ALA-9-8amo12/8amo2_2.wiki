@@ -19,38 +19,35 @@ Sander verder helpen met het realiseren van het oefen activity
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Buiten android bugs nee
 
-## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
-
-**Wat ga je vandaag doen?**
-
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
-
 # Dinsdag
+## Sander
+**Wat heb je sinds de vorige stand-up gedaan?**
+Was tegen een probleem aangekomen over hoe ik de data correct kan ophalen uit firebase
+
+**Wat ga je vandaag doen?**
+het probleem oplossen zodat ik de goede woorden kan verzamelen van het gekozen onderwerp
+
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Android bugs
+
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
 **Wat ga je vandaag doen?**
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
-## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
-
-**Wat ga je vandaag doen?**
-
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
-## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
-
-**Wat ga je vandaag doen?**
-
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
 
 # Donderdag
+## Sander
+**Wat heb je sinds de vorige stand-up gedaan?**
+Het mogelijk gemaakt om de woorden van een gekozen categorie op te halen
+
+**Wat ga je vandaag doen?**
+Niks ivm examen
+
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+niet van toepassing
+
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
@@ -58,18 +55,5 @@ Buiten android bugs nee
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
-
-**Wat ga je vandaag doen?**
-
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
-## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
-
-**Wat ga je vandaag doen?**
-
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
 
