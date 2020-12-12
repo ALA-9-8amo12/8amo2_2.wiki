@@ -30,12 +30,15 @@ het probleem oplossen zodat ik de goede woorden kan verzamelen van het gekozen o
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Android bugs
 
-## Naam
+## Christiaan
 **Wat heb je sinds de vorige stand-up gedaan?**
+Samen met Sander gekeken naar hoe we het oefenscherm kunnen realiseren
 
 **Wat ga je vandaag doen?**
+Verder Sander helpen om het scherm te realiseren
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Android bugs
 
 # Donderdag
 ## Sander
@@ -48,12 +51,13 @@ Niks ivm examen
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 niet van toepassing
 
-## Naam
+## Christiaan
 **Wat heb je sinds de vorige stand-up gedaan?**
+Sander verder geholpen met het realiseren van het oefenscherm en de basis aangemaakt voor het spelen scherm
 
 **Wat ga je vandaag doen?**
+Verder met het oefenscherm
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
-
+Problemen met het ophalen van de data en dan in een viewpager te zetten
 
