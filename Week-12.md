@@ -10,7 +10,7 @@ Niks, ik had de vorige keer examen
 Niet heel veel aan project, ik moet me even op een ander vak focussen
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
--
+nvt
 
 ## Naam
 **Wat is af? En wat moet nog gedaan worden deze week?**
