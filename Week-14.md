@@ -10,12 +10,15 @@ Verder met het maken van de spelen activiteit
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Bugs en tijdsnood
 
-## Naam
+## Christiaan
 **Wat heb je sinds de vorige stand-up gedaan?**
+Overlegt met Sander hoe we deze week ter werk gaan met het project.
 
 **Wat ga je vandaag doen?**
+Begin maken aan de scoreactivity
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Android bugs en tijdsnood
 
 # Dinsdag
 ## Sander
@@ -28,12 +31,15 @@ Werken aan de spelen activiteit
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 tijdsnood
 
-## Naam
+## Christiaan
 **Wat heb je sinds de vorige stand-up gedaan?**
+Verder werken aan de score activity
 
 **Wat ga je vandaag doen?**
+Werken aan de score activity, onder andere het aanmaken van de file en dan ernaar toe schrijven
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Android die niet mee werkt
 
 
 # Donderdag
@@ -47,11 +53,14 @@ Vandaag ga ik niet aan project werken, ik moet mij even richten op UML en Framew
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Nvt
 
-## Naam
+## Christiaan
 **Wat heb je sinds de vorige stand-up gedaan?**
+Ervoor gezorgt dat je een json file kan aanmaken op je telefoon locally
 
 **Wat ga je vandaag doen?**
+Naar de file schrijven en het ophalen van data werkend krijgen
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Naar de json file schrijven kunnen laten werken en dan de data laten zien
 
 
