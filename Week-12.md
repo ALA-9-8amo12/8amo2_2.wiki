@@ -38,15 +38,18 @@ Proberen de Oefenactivity werkend te krijgen
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Nee
-## Naam
+## Sander
 **Wat is af? En wat moet nog gedaan worden deze week?**
+De oefenactivity moet nog worden afgemaakt
 
 **Wat heb je sinds de vorige stand-up gedaan?**
+Niks ivm examens
 
 **Wat ga je vandaag doen?**
+Christiaan helpen als hij tegen problemen aanloopt
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Christiaan helpen met rare bugs
 # Woensdag
 ## Christiaan
 **Wat is af? En wat moet nog gedaan worden deze week?**
@@ -63,9 +66,13 @@ Android bugs
 
 ## Naam
 **Wat is af? En wat moet nog gedaan worden deze week?**
+De spelen activiteit moet nog worden gemaakt
 
 **Wat heb je sinds de vorige stand-up gedaan?**
+Ik had christiaan wat geholpen
 
 **Wat ga je vandaag doen?**
+ik ga aan de spelen activiteit werken
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Mogelijk problemen met firebase/android
