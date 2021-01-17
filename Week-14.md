@@ -48,7 +48,7 @@ Android die niet mee werkt
 Weer gewerkt aan de spelen activiteit
 
 **Wat ga je vandaag doen?**
-Vandaag ga ik niet aan project werken, ik moet mij even richten op UML en Frameworks
+Vandaag ga ik niet aan project werken, ik moet mij even richten op UML en Frameworks. Ik ga in het weekend er wel mee verder en denk ook wel dat ik het dan kan afronden
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Nvt
